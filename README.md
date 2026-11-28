@@ -2,6 +2,15 @@
 
 A C# console application for booking cinema tickets. It was made for an Object-Oriented Programming (OOP) class and demonstrates classes, inheritance, abstraction and polymorphism.
 
+## Members
+
+- Custodio, Gabriel C.
+- Fernandez, Florence I.
+- Manual, Joko Mcklien E.
+- Mendiola, Marky Charles P.
+- Olayvar, Daren Steven B.
+- Sarmiento, Brixz N.
+  
 ## Features
 
 - List movies with their screenings, schedules and prices
